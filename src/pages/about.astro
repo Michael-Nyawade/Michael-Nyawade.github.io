@@ -1,7 +1,7 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { site } from "../data/site.js";
-import { experience, education, skills } from "../data/experience.js";
+import { experience, education, certifications, skills } from "../data/experience.js";
 import { iconFor } from "../data/techIcons.js";
 ---
 
@@ -75,6 +75,24 @@ import { iconFor } from "../data/techIcons.js";
     <ul class="education-list">
       {
         education.map((item) => (
+          <li>
+            <div>
+              <strong>{item.qualification}</strong>
+              <span class="place">{item.place}</span>
+            </div>
+            <span class="period">{item.period}</span>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="container block">
+    <h2>Certifications</h2>
+
+    <ul class="education-list">
+      {
+        certifications.map((item) => (
           <li>
             <div>
               <strong>{item.qualification}</strong>

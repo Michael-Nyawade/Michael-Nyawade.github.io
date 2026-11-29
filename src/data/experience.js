@@ -37,6 +37,9 @@ export const education = [
     place: "Jomo Kenyatta University of Agriculture and Technology",
     period: "2018 - 2022",
   },
+];
+
+export const certifications = [
   {
     qualification: "Data Science",
     place: "Explore AI Academy",
@@ -47,7 +50,7 @@ export const education = [
 export const skills = [
   {
     group: "Languages",
-    items: ["Python", "SQL", "R"],
+    items: ["Python", "SQL", "R", "JavaScript", "Go"],
   },
   {
     group: "Data & machine learning",
