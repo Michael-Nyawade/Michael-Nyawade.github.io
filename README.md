@@ -1,61 +1,42 @@
-# Michael Nyawade Portfolio Website
+# Michael Nyawade - Portfolio
 
-Welcome to my personal portfolio website! This site showcases my experience, projects, skills, and contact information.  
+My personal portfolio site: projects, experience and ways to get in touch.
 
-## Live Site
+Live site: https://michael-nyawade.github.io
 
-You can view the live portfolio here: [https://michael-nyawade.github.io](https://michael-nyawade.github.io)
+## Built with
 
----
+- [Astro](https://astro.build) for the static site
+- Plain CSS, with a light and dark theme toggle
+- IBM Plex fonts through Fontsource, and brand icons from simple-icons
+- GitHub Actions and GitHub Pages for deployment
 
-## About Me
+## Run it locally
 
-I’m **Michael Nyawade**, a passionate data enthusiast with a Bachelor's degree in Statistics and additional training in Data Science.  
+Requires Node 22.
 
-My professional experience spans fiscal analysis, credit analysis, research & planning, and software development. Currently, I am focused on software development while nurturing my passion for data science.  
+```bash
+npm install
+npm run dev       # dev server at http://localhost:4321
+npm run build     # production build in dist/
+npm run preview   # preview the production build
+```
 
-I enjoy building data-driven solutions, analyzing trends, and transforming insights into actionable strategies. One of my ongoing projects is **SmartDuka**, a smart shop management system designed to help small businesses manage inventory, track sales, and gain daily insights.  
+## Where things live
 
----
+- `src/data/site.js` - name, contact links, CV path and navigation
+- `src/data/projects.js` - the project cards
+- `src/data/experience.js` - experience, education, certifications and skills
+- `src/pages/` - the Home, Projects, About and Contact pages
+- `src/assets/` - project screenshots, portrait and skill icons
+- `public/` - the CV PDF, favicons, `robots.txt` and `sitemap.xml`
 
-## Skills
+## Deployment
 
-- **Programming Languages:** Python, R, SQL, Go, JavaScript  
-- **Data Science:** Machine Learning, Data Analysis, Statistics  
-- **Tools & Libraries:** Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn  
-
----
-
-## Projects
-
-1. **SmartDuka (In Progress)**  
-   A shop management platform for small businesses to manage inventory, sales, and credit.  
-
-2. **Diabetes Prediction Using Logistic Regression**  
-   Built a Logistic Regression model on the Pima Indians dataset. ROC-AUC: ~0.81. Key predictors: `glucose`, `BMI`, `pregnancies.  `
-
-3. **Customer Segmentation Using RFM Analysis**  
-   Segmented customers using RFM metrics and K-Means clustering to identify VIPs and at-risk users.  
-
-4. **Kenyan Housing Market Analysis**  
-   Explored housing prices in Kenya, analyzing the impact of location and property size.  
-
-5. **Petroleum Price vs Inflation**  
-   Studied the effect of petroleum price changes on Nairobi's CPI, focusing on kerosene, gasoline, and diesel.  
-
----
+Every push to `main` runs `.github/workflows/deploy.yml`, which builds the site and publishes `dist/` to GitHub Pages.
 
 ## Contact
-- **Email:** mikeokello17@gmail.com  
-- **LinkedIn:** [Michael Nyawade](https://www.linkedin.com/in/michael-nyawade-9a02b5276/)  
-- **GitHub:** [Michael-Nyawade](https://github.com/Michael-Nyawade)  
 
----
-
-## Features
-
-- Responsive design for desktop and mobile  
-- Dark and light theme toggle  
-- Clean, modern UI with smooth navigation  
-
----
+- Email: mikeokello17@gmail.com
+- LinkedIn: https://www.linkedin.com/in/michael-nyawade
+- GitHub: https://github.com/Michael-Nyawade
