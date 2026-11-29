@@ -29,7 +29,7 @@ export const projects = [
     ],
     image: "segmentation.png",
     imageAlt:
-      "The Streamlit app's segment predictor: RFM values entered on the left, a predicted Mid-Value segment shown below.",
+      "The customer segmentation app's Account Lookup page: recency, frequency and monetary values entered at the top, with the predicted Mid-Value segment and suggested actions shown below.",
     demo: "https://customer-segmentation-rfm-app.vercel.app/",
     code: "https://github.com/Michael-Nyawade/customer-segmentation-rfm",
   },
@@ -78,7 +78,7 @@ export const projects = [
     stack: ["Python", "scikit-learn", "pandas", "matplotlib"],
     image: "housing.png",
     imageAlt:
-      "The Streamlit app's rental price predictor: bedroom, bathroom and estate inputs on the left, a predicted price and a chart of average price by estate on the right.",
+      "The Housing in Kenya rent estimator: Westlands, 3 bedrooms and 2 bathrooms chosen on the left, an estimated monthly rent of KSh 111,520 with its typical error and a histogram of listing rents on the right.",
     demo: "https://housing-in-kenya.vercel.app/",
     code: "https://github.com/Michael-Nyawade/housing-in-kenya",
   },
