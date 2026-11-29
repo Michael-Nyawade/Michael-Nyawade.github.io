@@ -7,7 +7,7 @@ export const site = {
   email: "mikeokello17@gmail.com",
   whatsapp: "https://wa.me/254705932858",
   github: "https://github.com/Michael-Nyawade",
-  linkedin: "https://www.linkedin.com/in/michael-nyawade-9a02b5276/",
+  linkedin: "https://www.linkedin.com/in/michael-nyawade",
   cv: "/Michael_Nyawade_CV.pdf",
   nav: [
     { label: "Home", href: "/" },

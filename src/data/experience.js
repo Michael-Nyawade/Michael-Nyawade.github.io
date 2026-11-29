@@ -37,6 +37,9 @@ export const education = [
     place: "Jomo Kenyatta University of Agriculture and Technology",
     period: "2018 - 2022",
   },
+];
+
+export const certifications = [
   {
     qualification: "Data Science",
     place: "Explore AI Academy",
@@ -47,7 +50,7 @@ export const education = [
 export const skills = [
   {
     group: "Languages",
-    items: ["Python", "SQL", "R"],
+    items: ["Python", "SQL", "R", "JavaScript", "Go"],
   },
   {
     group: "Data & machine learning",
@@ -64,29 +67,5 @@ export const skills = [
   {
     group: "Tools",
     items: ["Git", "GitHub", "Jupyter Notebook", "Linux"],
-  },
-];
-
-export const testimonials = [
-  {
-    quote:
-      "I've had the pleasure of working with Michael, a highly analytical and dependable professional - an asset to any research and planning team, with strong skills in data analysis, reporting, and strategic support.",
-    name: "Jemimah Muraya",
-    role: "Manager, Research and Planning",
-    company: "Privatization Authority",
-  },
-  {
-    quote:
-      "I've found Michael to be a proactive, analytical, and reliable team member - consistently delivering quality research, insightful analysis, and valuable support to strategic planning and performance reporting initiatives.",
-    name: "Jairus Koech",
-    role: "Principal Research and Planning Officer",
-    company: "Privatization Authority",
-  },
-  {
-    quote:
-      "A detail-oriented and dependable analyst, Michael brought clarity to complex credit data, supported decision-making with accurate insights, and consistently demonstrated professionalism, initiative, and strong analytical skills throughout his tenure.",
-    name: "Jerome Mbithi",
-    role: "Product Manager",
-    company: "Metropol Corporation Limited",
   },
 ];

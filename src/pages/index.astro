@@ -4,6 +4,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 import IconLink from "../components/IconLink.astro";
 import portrait from "../assets/profile/Passport.png";
 import { site } from "../data/site.js";
+import { projects } from "../data/projects.js";
 ---
 
 <BaseLayout>
@@ -45,6 +46,27 @@ import { site } from "../data/site.js";
       quality={80}
       loading="eager"
     />
+  </section>
+
+  <section class="container featured">
+    <h2>Selected projects</h2>
+
+    <ul class="cards">
+      {
+        projects.map((project) => (
+          <li class="card">
+            <h3>{project.title}</h3>
+            <p>{project.summary}</p>
+            <p class="links">
+              <a href={project.demo} target="_blank" rel="noopener noreferrer">Live app</a>
+              <a href={project.code} target="_blank" rel="noopener noreferrer">Code on GitHub</a>
+            </p>
+          </li>
+        ))
+      }
+    </ul>
+
+    <p class="all"><a href="/projects">View all projects</a></p>
   </section>
 </BaseLayout>
 
@@ -96,6 +118,55 @@ import { site } from "../data/site.js";
     object-position: top;
     border-radius: 50%;
     border: 1px solid var(--line);
+  }
+
+  /* Selected projects */
+  .featured {
+    padding-block: clamp(2.5rem, 6vw, 3.5rem) clamp(3rem, 8vw, 5rem);
+    border-top: 1px solid var(--line);
+  }
+
+  .featured h2 {
+    margin-bottom: 1.5rem;
+  }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(17rem, 1fr));
+    gap: 1.25rem;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .card {
+    display: flex;
+    flex-direction: column;
+    padding: 1.5rem;
+    border: 1px solid var(--line);
+    border-radius: 10px;
+  }
+
+  .card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 0.6rem;
+  }
+
+  .card p {
+    color: var(--muted);
+    font-size: 0.98rem;
+  }
+
+  .card .links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.4rem 1.25rem;
+    margin: auto 0 0;
+    padding-top: 0.75rem;
+  }
+
+  .all {
+    margin: 1.75rem 0 0;
   }
 
   @media (min-width: 40rem) {
