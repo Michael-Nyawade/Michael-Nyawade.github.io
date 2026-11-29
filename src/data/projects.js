@@ -30,7 +30,7 @@ export const projects = [
     image: "segmentation.png",
     imageAlt:
       "The Streamlit app's segment predictor: RFM values entered on the left, a predicted Mid-Value segment shown below.",
-    demo: "https://customer-segmentation-rfm-k-means.streamlit.app/",
+    demo: "https://customer-segmentation-rfm-app.vercel.app/",
     code: "https://github.com/Michael-Nyawade/customer-segmentation-rfm",
   },
   {
@@ -72,14 +72,14 @@ export const projects = [
         "complexity of Random Forest didn't buy any accuracy here.",
       "An R² of about 0.47 means bedrooms, bathrooms and estate explain " +
         "under half the variance in price - that's a real limit of the feature " +
-        "set, not a bug, and the app states the R² next to every prediction so " +
-        "it isn't presented as more certain than it is.",
+        "set, not a bug, and the app shows the typical prediction error next to " +
+        "every estimate so it isn't presented as more certain than it is.",
     ],
     stack: ["Python", "scikit-learn", "pandas", "matplotlib"],
     image: "housing.png",
     imageAlt:
       "The Streamlit app's rental price predictor: bedroom, bathroom and estate inputs on the left, a predicted price and a chart of average price by estate on the right.",
-    demo: "https://housing-in-kenya-lr.streamlit.app/",
+    demo: "https://housing-in-kenya.vercel.app/",
     code: "https://github.com/Michael-Nyawade/housing-in-kenya",
   },
 ];
